@@ -1,0 +1,14 @@
+.env
+.env.*
+!.env.example
+.agents/
+.codex/
+AGENTS.md
+.DS_Store
+
+.local/
+.next/
+node_modules/
+*.tsbuildinfo
+test-results/
+playwright-report/
